@@ -1,5 +1,5 @@
+pandas
+joblib
+scikit-learn
 discord.py
 python-dotenv
-joblib
-pandas
-scikit-learn==1.9.1
