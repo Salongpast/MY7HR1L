@@ -1,0 +1,22 @@
+# Local environment and secrets
+.env
+!.env.example
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Locally collected bot feedback
+feedback.csv
+
+# Temporary model update artifacts
+spam_model_new.pkl
+spam_model_backup.pkl
